@@ -1,5 +1,5 @@
 {
-	"image": "oven/bun:1.4.5",
+	"image": "oven/bun:1.5.0",
 	"customizations": {
 		"vscode": {
 			"extensions": [
